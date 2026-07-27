@@ -1,1 +1,0 @@
-# copa-do-mundo-2
